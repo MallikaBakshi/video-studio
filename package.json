@@ -1,0 +1,23 @@
+{
+  "name": "video-studio",
+  "version": "1.0.0",
+  "description": "Remotion video studio — AI/enterprise explainer videos (information type)",
+  "scripts": {
+    "studio": "npx remotion studio",
+    "render": "npx remotion render AgentExplainer out/agent-explainer.mp4",
+    "build": "npx remotion render"
+  },
+  "type": "module",
+  "dependencies": {
+    "@remotion/cli": "^4.0.443",
+    "@remotion/google-fonts": "^4.0.443",
+    "@remotion/media": "^4.0.443",
+    "@remotion/transitions": "^4.0.443",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "remotion": "^4.0.443",
+    "typescript": "^6.0.2"
+  }
+}
